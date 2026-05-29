@@ -1,3 +1,12 @@
+---
+license: mit
+tags:
+  - openclaw
+  - dashboard
+  - react
+  - streamlit
+---
+
 # OpenClaw Ops Dashboard
 
 Developer-facing dashboard experiments for OpenClaw operations.
